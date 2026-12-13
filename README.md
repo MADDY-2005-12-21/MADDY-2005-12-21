@@ -6,7 +6,7 @@ I'm a B.Tech Artificial Intelligence & Data Science undergraduate at Misrimal Na
 
 I enjoy building machine learning models and AI-powered applications that solve real-world problems, especially in healthcare and data analytics.
 
-- 🎓 B.Tech Artificial Intelligence & Data Science — 2027
+- 🎓 B.Tech Artificial Intelligence & Data Science — 2023-2027
 - 💼 Machine Learning Intern at Approtech R&D Solutions Pvt. Ltd.
 - 🤖 Interested in Machine Learning, Healthcare AI, and Data Science
 - 🏥 Developed an AI-assisted Healthcare Management Platform
