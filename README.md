@@ -9,7 +9,7 @@
 
 ## About
 
-I am a B.Tech AI & Data Science student (class of 2027) at Misrimal Navajee Munoth Jain Engineering College, Chennai. I build web applications and machine learning projects, with a strong interest in healthcare AI.
+I am a B.Tech AI & Data Science student (2023-2027) at Misrimal Navajee Munoth Jain Engineering College, Chennai. I build web applications and machine learning projects and enjoy turning ideas into practical, working software.
 
 - 💼 **Experience:** Machine Learning Intern, Approtech R&D Solutions (July 2025)
 - 🔭 **Now building:** Dark pattern detection for e-commerce (final-year project)
