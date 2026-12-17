@@ -40,7 +40,7 @@
 
 ### 🏥 [HealthAI](https://github.com/MADDY-2005-12-21/HEALTH_MONITOR): Health Monitoring Platform
 - Patient and doctor portals with appointments, prescriptions and real-time chat
-- Health-risk classification from heart rate, SpO₂ and temperature
+- Rule-based risk engine using heart rate, SpO₂ and temperature, with health scores
 - AI health assistant, symptom checker, live dashboards and PDF reports
 
 `Python` `Flask` `SQLite` `Flask-SocketIO` `Chart.js`
@@ -51,6 +51,17 @@
 - Main focus: countdown timer and offer-validity analysis
 
 `Python` `FastAPI` `React` `YOLO` `OpenCV` `SQLite`
+
+### 🎙️ [Nova Voice Agent](https://github.com/MADDY-2005-12-21/agentic-ai)
+- Browser voice commands that play YouTube videos and draft Gmail messages
+
+`Python` `Flask` `JavaScript` `Speech Recognition`
+
+### 🔎 [Campus Lost & Found](https://github.com/MADDY-2005-12-21/FOUND-LOST-SYSTEM-IN-CAMPUS)
+- User registration and login with hashed passwords
+- Post, browse and delete lost or found item reports
+
+`Python` `Flask` `SQLite` `JavaScript`
 
 ### 📊 Sales Prediction
 - Internship project: data preprocessing, feature selection, regression and model evaluation
