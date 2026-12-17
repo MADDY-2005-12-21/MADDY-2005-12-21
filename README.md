@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5ff,50:a259ff,100:ff2d78&height=210&section=header&text=Madhavan%20Varadharajan&fontSize=44&fontColor=ffffff&fontAlignY=35&desc=AI%20%26%20Data%20Science%20%7C%20Machine%20Learning%20%7C%20Healthcare%20AI&descSize=17&descAlignY=57" width="100%" alt="Madhavan Varadharajan, AI and Data Science"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5ff,50:a259ff,100:ff2d78&height=210&section=header&text=Madhavan%20Varadharajan&fontSize=44&fontColor=ffffff&fontAlignY=35&desc=AI%20and%20Data%20Science%20%7C%20Machine%20Learning%20%7C%20Healthcare%20AI&descSize=17&descAlignY=57" width="100%" alt="Madhavan Varadharajan, AI and Data Science"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logoColor=00f5ff)](https://linkedin.com/in/madhavan-varadharajan-84044a35b)
 [![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=ff2d78)](mailto:madhavanvaradharajan2005@gmail.com)
