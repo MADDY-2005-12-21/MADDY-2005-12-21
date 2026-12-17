@@ -1,83 +1,88 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5ff,50:a259ff,100:ff2d78&height=200&section=header&text=Madhavan%20Varadharajan&fontSize=42&fontColor=ffffff&fontAlignY=36" width="100%" alt="Madhavan Varadharajan"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5ff,50:a259ff,100:ff2d78&height=210&section=header&text=Madhavan%20Varadharajan&fontSize=44&fontColor=ffffff&fontAlignY=35&desc=AI%20%26%20Data%20Science%20%7C%20Machine%20Learning%20%7C%20Healthcare%20AI&descSize=17&descAlignY=57" width="100%" alt="Madhavan Varadharajan, AI and Data Science"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A259FF&center=true&vCenter=true&width=600&lines=AI+%26+Data+Science+Undergraduate;Machine+Learning+Developer;Healthcare+AI+Enthusiast" alt="Roles"/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-00f5ff?style=for-the-badge)](https://linkedin.com/in/madhavan-varadharajan-84044a35b)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-ff2d78?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MADDY-2005-12-21)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logoColor=00f5ff)](https://linkedin.com/in/madhavan-varadharajan-84044a35b)
+[![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=ff2d78)](mailto:madhavanvaradharajan2005@gmail.com)
 
 </div>
 
-## 👋 About Me
+## About
 
-- 🎓 B.Tech AI & Data Science, Misrimal Navajee Munoth Jain Engineering College, Chennai (2023–2027)
-- 💼 Machine Learning Intern, Approtech R&D Solutions Pvt. Ltd. (July 2025)
-- 🤖 Interested in Machine Learning, Healthcare AI and Data Science
+I am a B.Tech AI & Data Science student (class of 2027) at Misrimal Navajee Munoth Jain Engineering College, Chennai. I build web applications and machine learning projects, with a strong interest in healthcare AI.
 
-## 🛠️ Tech Stack
+- 💼 **Experience:** Machine Learning Intern, Approtech R&D Solutions (July 2025)
+- 🔭 **Now building:** Dark pattern detection for e-commerce (final-year project)
+
+## Tech Stack
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-00f5ff?style=for-the-badge&logo=python&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00f5ff?style=for-the-badge&logo=cplusplus&logoColor=black)
-![Java](https://img.shields.io/badge/Java_(Basic)-00f5ff?style=for-the-badge)
-![JavaScript](https://img.shields.io/badge/JavaScript-00f5ff?style=for-the-badge&logo=javascript&logoColor=black)
+<img src="https://skillicons.dev/icons?i=python,cpp,java,js,flask,sqlite,mysql,sklearn,git,vscode&perline=10" alt="Python, C++, Java, JavaScript, Flask, SQLite, MySQL, Scikit-learn, Git, VS Code"/>
 
-![NumPy](https://img.shields.io/badge/NumPy-a259ff?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-a259ff?style=for-the-badge&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-a259ff?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-a259ff?style=for-the-badge)
-
-![Flask](https://img.shields.io/badge/Flask-ff2d78?style=for-the-badge&logo=flask&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-ff2d78?style=for-the-badge&logo=sqlite&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL_(Basic)-ff2d78?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-ff2d78?style=for-the-badge&logo=git&logoColor=white)
+`NumPy` · `Pandas` · `Matplotlib` · `Jupyter`
 
 </div>
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🏥 [HealthAI](https://github.com/MADDY-2005-12-21/HEALTH_MONITOR): Health Monitoring Platform
-- Patient and doctor portals with appointments, prescriptions and real-time chat
-- Rule-based risk engine using heart rate, SpO₂ and temperature, with health scores
-- AI health assistant, symptom checker, live dashboards and PDF reports
+<table>
+<tr>
+<td width="50%" valign="top">
 
-`Python` `Flask` `SQLite` `Flask-SocketIO` `Chart.js`
+### 🏥 HealthAI
+Patient and doctor health platform with a rule-based risk engine, real-time chat, dashboards, an AI health assistant and PDF reports.
 
-### 🕵️ Dark Pattern Detection in E-Commerce 🚧 *In progress*
-- Final-year project: visual detection and behavioural analysis of dark patterns
-- Built around a Chrome extension, FastAPI backend, React dashboard and YOLO model
-- Main focus: countdown timer and offer-validity analysis
+`Flask` `SQLite` `Socket.IO` `Chart.js`
 
-`Python` `FastAPI` `React` `YOLO` `OpenCV` `SQLite`
+**[View code →](https://github.com/MADDY-2005-12-21/HEALTH_MONITOR)**
 
-### 🎙️ [Nova Voice Agent](https://github.com/MADDY-2005-12-21/agentic-ai)
-- Browser voice commands that play YouTube videos and draft Gmail messages
+</td>
+<td width="50%" valign="top">
 
-`Python` `Flask` `JavaScript` `Speech Recognition`
+### 🕵️ Dark Pattern Detection
+Final-year project studying deceptive design in e-commerce, using a Chrome extension, a dashboard and a YOLO model.
 
-### 🔎 [Campus Lost & Found](https://github.com/MADDY-2005-12-21/FOUND-LOST-SYSTEM-IN-CAMPUS)
-- User registration and login with hashed passwords
-- Post, browse and delete lost or found item reports
+`FastAPI` `React` `YOLO` `OpenCV`
 
-`Python` `Flask` `SQLite` `JavaScript`
+🚧 **In progress**
 
-### 📊 Sales Prediction
-- Internship project: data preprocessing, feature selection, regression and model evaluation
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-`Python` `Pandas` `Scikit-learn`
+### 🎙️ Nova Voice Agent
+Browser voice commands that play YouTube videos and draft Gmail messages.
 
-### 🩺 Remote Healthcare Monitoring System
-- NEURA '25 AI Hackathon: health parameter analysis, risk and anomaly detection
+`Flask` `JavaScript` `Speech Recognition`
 
-## 📜 Certifications & Achievements
+**[View code →](https://github.com/MADDY-2005-12-21/agentic-ai)**
 
-- NPTEL: Programming in Java (Elite, 71%)
-- Google Career Certificate: Get Started with Python
-- Infosys Springboard: Spring 5 Basics with Spring Boot
-- Digilabs: Python Basic (Level Up Program)
-- NEURA '25 AI Hackathon: AI for Global Innovation
-- Deep Learning Workshop, CSI, MNMJEC
+</td>
+<td width="50%" valign="top">
+
+### 🔎 Campus Lost & Found
+Register, log in, and post, browse or delete lost and found item reports.
+
+`Flask` `SQLite` `JavaScript`
+
+**[View code →](https://github.com/MADDY-2005-12-21/FOUND-LOST-SYSTEM-IN-CAMPUS)**
+
+</td>
+</tr>
+</table>
+
+**Also built:** a sales prediction regression model (internship) and a remote healthcare monitoring system (NEURA '25 AI Hackathon).
+
+## Certifications
+
+| Certification | Provider |
+|---|---|
+| Programming in Java (Elite, 71%) | NPTEL |
+| Get Started with Python | Google Career Certificates |
+| Spring 5 Basics with Spring Boot | Infosys Springboard |
+| Python Basic (Level Up Program) | Digilabs |
+| Deep Learning Workshop | CSI, MNMJEC |
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2d78,50:a259ff,100:00f5ff&height=110&section=footer" width="100%" alt=""/>
