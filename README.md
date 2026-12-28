@@ -12,13 +12,13 @@
 I am a B.Tech AI & Data Science student (2023-2027) at Misrimal Navajee Munoth Jain Engineering College, Chennai. I build web applications and machine learning projects and enjoy turning ideas into practical, working software.
 
 - 💼 **Experience:** Machine Learning Intern, Approtech R&D Solutions (July 2025)
-- 🔭 **Now building:** Dark pattern detection for e-commerce (final-year project)
+- 🔭 **Now building:** [Dark pattern detection for e-commerce](https://github.com/MADDY-2005-12-21/dark-pattern-detector) (final-year project)
 
 ## Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,java,js,flask,sqlite,mysql,sklearn,git,vscode&perline=10" alt="Python, C++, Java, JavaScript, Flask, SQLite, MySQL, Scikit-learn, Git, VS Code"/>
+<img src="https://skillicons.dev/icons?i=python,cpp,java,js,react,flask,fastapi,sqlite,mysql,sklearn,opencv,docker,git,vscode&perline=7" alt="Python, C++, Java, JavaScript, React, Flask, FastAPI, SQLite, MySQL, Scikit-learn, OpenCV, Docker, Git, VS Code"/>
 
 `NumPy` · `Pandas` · `Matplotlib` · `Jupyter`
 
@@ -40,12 +40,12 @@ Patient and doctor health platform with a rule-based risk engine, real-time chat
 </td>
 <td width="50%" valign="top">
 
-### 🕵️ Dark Pattern Detection
-Final-year project studying deceptive design in e-commerce, using a Chrome extension, a dashboard and a YOLO model.
+### 🕵️ Dark Pattern Detector
+Chrome extension, API and dashboard that monitor timers, prices, cart options, subscription terms and popups on shopping pages, and explain each verdict.
 
-`FastAPI` `React` `YOLO` `OpenCV`
+`FastAPI` `React` `SQLite` `YOLO` `OpenCV`
 
-🚧 **In progress**
+**[View code →](https://github.com/MADDY-2005-12-21/dark-pattern-detector)** · 🚧 In progress
 
 </td>
 </tr>
